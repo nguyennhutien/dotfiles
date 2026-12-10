@@ -1,4 +1,3 @@
-{{ if eq .chezmoi.os "darwin" }}
-# mise activation (macOS only)
-eval "$(mise activate zsh)"
-{{ end }}
+if command -v mise >/dev/null; then
+  eval "$(mise activate zsh)"
+fi

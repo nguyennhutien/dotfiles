@@ -1,4 +1,3 @@
-{{ if eq .chezmoi.os "darwin" }}
-# direnv hook
-eval "$(direnv hook zsh)"
-{{ end }}
+if command -v direnv >/dev/null; then
+  eval "$(direnv hook zsh)"
+fi

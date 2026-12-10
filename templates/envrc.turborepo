@@ -1,4 +1,3 @@
-use mise
 dotenv_if_exists .envrc.local
 
 

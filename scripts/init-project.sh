@@ -81,12 +81,6 @@ else
 # direnv activation
 # =========================================================
 
-# Load mise (project-local)
-eval "$(mise activate bash)"
-
-# Optional: auto-install tools on enter
-mise install
-
 # Optional: load local env overrides
 if [ -f ".env.local" ]; then
   source .env.local
@@ -103,7 +97,8 @@ fi
 echo
 echo "Next steps:"
 echo "  1. Review .mise.toml (adjust runtimes if needed)"
-echo "  2. Run: direnv allow"
-echo "  3. Verify: mise current"
+echo "  2. Install the project tools: mise install"
+echo "  3. Run: direnv allow (if using .envrc)"
+echo "  4. Verify: mise current"
 echo
 ok "Project runtime initialized"
